@@ -13,6 +13,12 @@ Open-source infrastructure for building, running, and evaluating AI agents and d
 
 Each project can be used on its own or combined as a stack.
 
+## Release Compatibility
+
+| Stack Line | `agent-runtime` | `execution-engine` | `agent-server` | `evals` |
+|---|---|---|---|---|
+| `0.1.x` | [`v0.1.0`](https://github.com/Kasitek-Labs/agent-runtime/releases/tag/v0.1.0) | [`v0.1.0`](https://github.com/Kasitek-Labs/execution-engine/releases/tag/v0.1.0) | [`v0.1.0`](https://github.com/Kasitek-Labs/agent-server/releases/tag/v0.1.0) | [`v0.1.0`](https://github.com/Kasitek-Labs/evals/releases/tag/v0.1.0) |
+
 ## Community & Contributing
 
 - **Questions & ideas:** [GitHub Discussions](https://github.com/orgs/Kasitek-Labs/discussions)
