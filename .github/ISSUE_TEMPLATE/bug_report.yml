@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible bug or unexpected behaviour
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a bug. Please include enough detail to reproduce it cleanly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal code snippet, command, or configuration that triggers the issue.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output / logs
+      description: Relevant stack trace or command output (redact any API keys or secrets).
+      render: shell
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js / Rust version, package version or commit SHA.
+      placeholder: "e.g. Ubuntu 24.04, Node 24.1, commit abc1234"
+    validations:
+      required: true
