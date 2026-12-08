@@ -12,3 +12,4 @@
 
 - [ ] Tests and typechecks/linters pass locally
 - [ ] Documentation updated (if user-facing behaviour changed)
+- [ ] `CHANGELOG.md` updated under `Unreleased` (if user-facing change)
